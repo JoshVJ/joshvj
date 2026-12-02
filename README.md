@@ -1,4 +1,6 @@
-## Hi there 👋
+## Hiya there 👋
+The name is Joshua Vento-Jones :)
+🤘Computer Science at UT Austin Class of 2029🧡
 
 <!--
 **JoshVJ/joshvj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
