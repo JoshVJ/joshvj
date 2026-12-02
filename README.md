@@ -1,6 +1,6 @@
-## Hiya there 👋
-The name is Joshua Vento-Jones :)
-🤘Computer Science at UT Austin Class of 2029🧡
+- 👋 Hiya there :D I'm @joshvj, welcome to my GitHub page!
+- 🤘 Studying Computer Science at UT Austin Class of 2029🧡
+- 👀 Interested in cybersecurity, particularly forensics and pentesting
 
 <!--
 **JoshVJ/joshvj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
